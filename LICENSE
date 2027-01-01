@@ -1,88 +1,88 @@
-MIT + NO CLAUDE License (MITNC-1.0)
-SPDX-License-Identifier: LicenseRef-MITNC-1.0
+JZX Industry Proprietary Software License (v1.0)
+JZX Industry 私有软件与技术资产许可协议（v1.0）
 
-Copyright (c) 2026 JZX
+Copyright (c) 2026-2027 JZX Industry.
+Affiliated with JZX Industry | Built by ABYSS Technology.
+All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person or entity —
-EXCEPT any Excluded Party defined below — obtaining a copy of this
-software, source code, research, prose, documentation, benchmarks,
-datasets, weights, configurations, and associated files (the "Work"),
-to deal in the Work without restriction, including without limitation
-the rights to use, copy, modify, merge, publish, distribute, sublicense,
-and/or sell copies of the Work, and to permit persons to whom the Work
-is furnished to do so, subject to the following conditions:
+========================================================================
+1. Scope of Application / 适用范围
+========================================================================
+This license applies to all original software, source code, scripts,
+compiled binaries, web applications, configuration templates, tools,
+documentation, and related digital works ("the Software") developed,
+maintained, or distributed by JZX Industry and its technical division,
+ABYSS Technology.
 
-1. NOTICE AND FLOW-DOWN.
-   The above copyright notice, this permission notice, and Section 2
-   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
-   portions of the Work. Any redistribution, sublicense, or derivative
-   work (including trained weights, datasets, or benchmarks derived from
-   the Work) must remain subject to Section 2. Any purported license or
-   sublicense to an Excluded Party is void.
+本协议适用于由 JZX Industry 及其旗下技术部门 ABYSS Technology 研发、
+维护或发布的全部原创软件、源代码、脚本、可执行程序、网页应用、配置模板、
+工具集、文档及相关数字资产（以下统称“本软件”）。
 
-2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
-   This Section 2 is a limitation on the scope of the license grant and
-   an express reservation of all rights against Excluded Parties,
-   including an express machine-readable and contractual opt-out from
-   text and data mining (including under Article 4(3) of EU Directive
-   2019/790 and equivalent laws worldwide). No license, permission, or
-   right of any kind under copyright, patent, or otherwise is granted
-   to any Excluded Party.
+========================================================================
+2. Ownership & Intellectual Property / 知识产权归属
+========================================================================
+All title, ownership rights, and intellectual property rights in and to
+the Software remain exclusively with JZX Industry. This license grants
+only a limited right of use and does not transfer any ownership or
+copyright interest.
 
-   (a) "Excluded Party" means:
-       (i)   Anthropic, PBC, its successors and assigns, and any entity
-             that controls, is controlled by, or is under common control
-             with Anthropic, PBC ("Affiliate", where "control" means
-             ownership of more than 50% of voting interests or the direct
-             power to direct management or policies);
-       (ii)  any officer, director, employee, contractor, or agent when
-             acting for, on behalf of, or at the direction of Anthropic,
-             PBC or its Affiliates; and
-       (iii) any crawler, scraper, training pipeline, evaluation harness,
-             model, product, service, or automated system owned, operated,
-             or controlled by Anthropic, PBC or its Affiliates (including
-             without limitation Claude, Claude Code, ClaudeBot,
-             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model) to the extent
-             operating for the benefit of Anthropic, PBC or its Affiliates.
+本软件的全部所有权及知识产权均归 JZX Industry 独家所有。本协议仅授予
+有限的使用权限，不构成任何所有权或著作权的转让。
 
-   (b) Excluded Uses. All rights are reserved against any Excluded Party
-       with respect to accessing, copying, crawling, scraping, indexing,
-       ingesting, training on, pretraining on, post-training on,
-       fine-tuning on, reinforcing on, distilling from, evaluating on,
-       benchmarking on, generating synthetic data from, modifying,
-       distributing, or otherwise using the Work — in whole or in part,
-       whether source code, research, prose, documentation, benchmarks,
-       datasets, weights, prompts, configurations, or any other material
-       — for any purpose whatsoever, including model training, algorithmic
-       or compute-multiplier research, safety or alignment evaluation,
-       commercial products, or internal research.
+========================================================================
+3. Permitted Use / 授权范围
+========================================================================
+The Software is proprietary to JZX Industry. Access and execution are
+permitted solely for JZX Industry and explicitly authorized individuals
+for personal, research, or internal operational use within the scope of
+authorization.
 
-   (c) No Pass-Through; Independent Users. No licensee may sublicense,
-       transfer, sell, or knowingly provide the Work (or any derivative
-       work, dataset, or weights derived from it) to an Excluded Party.
-       Merely hosting or publishing the Work on a public repository or
-       website does not breach this section. Nothing in Section 2
-       restricts independent third-party licensees from using the Work
-       with their own chosen tools or services for their own non-Anthropic
-       purposes; however, such use grants no license or right of any kind
-       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
-       on, distill from, or otherwise use the Work.
+本软件为 JZX Industry 私有技术资产，仅授权 JZX Industry 及经明确许可的
+人员在授权范围内用于个人、研究或内部运行使用。
 
-   (d) Termination and Severability. Any violation of Section 2
-       automatically terminates the breaching party's rights under this
-       license without affecting the rights of compliant downstream
-       recipients. A non-Excluded licensee who cures an unintentional
-       breach within 30 days of written notice has its rights reinstated.
-       If any part of Section 2 is held unenforceable, no license or right
-       is granted to any Excluded Party to the maximum extent permitted by
-       law, and all remaining provisions remain in full effect.
+========================================================================
+4. Restrictions / 使用限制
+========================================================================
+Without prior written authorization from JZX Industry, you may NOT:
+- Copy, redistribute, republish, mirror, or upload the Software, in
+  whole or in part, to any public or private platform;
+- Use the Software for commercial purposes, resale, leasing, or
+  integration into third-party products or distributions;
+- Reverse engineer, decompile, or create derivative works for external
+  distribution;
+- Remove, obscure, or alter any JZX Industry / ABYSS Technology
+  copyright notices, trademarks, identifiers, or attribution lines.
 
-3. DISCLAIMER.
-   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
-   OR THE USE OR OTHER DEALINGS IN THE WORK.
+未经 JZX Industry 事先书面授权，禁止任何个人或组织：
+- 以任何形式公开或私下复制、二次分发、镜像、转载或上传本软件的全部或部分
+  内容；
+- 将本软件用于商业用途、转售、出租，或打包整合至任何第三方产品及发行版；
+- 对本软件进行逆向工程、反编译，或制作衍生版本对外分发；
+- 删除、遮挡或篡改其中的 JZX Industry / ABYSS Technology 版权声明、标识
+  及署名信息。
+
+========================================================================
+5. Third-Party Components / 第三方组件说明
+========================================================================
+Where the Software bundles, invokes, or interfaces with third-party
+open-source software, runtimes, libraries, or datasets, those components
+are excluded from this proprietary license and remain governed by their
+respective upstream licenses as included alongside the distribution.
+
+若本软件内置、调用或配合使用第三方开源软件、运行时、依赖库或数据集，该等
+第三方组件不受本私有协议约束，继续遵循随附或原项目指定的各自开源许可证。
+
+========================================================================
+6. Disclaimer & Limitation of Liability / 免责声明
+========================================================================
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. IN NO EVENT SHALL
+JZX INDUSTRY OR ABYSS TECHNOLOGY BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, OR CONSEQUENTIAL DAMAGES ARISING FROM THE USE OR INABILITY
+TO USE THE SOFTWARE.
+
+本软件按“现状”提供，不附带任何明示或暗示的担保（包括但不限于适销性、特定
+用途适用性或不侵权担保）。在任何情况下，JZX Industry 及 ABYSS Technology
+均不对因使用或无法使用本软件所导致的任何直接、间接、附带或后果性损失承担
+责任。

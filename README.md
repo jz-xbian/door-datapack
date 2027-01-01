@@ -26,4 +26,4 @@ Detailed visual guide: **[jz-xbian.github.io/door-datapack/v1.1](https://jz-xbia
 
 ## 📄 License
 
-Public — free to use, modify and redistribute.
+JZX Industry Proprietary Software License (v1.0) — see [LICENSE](LICENSE).
